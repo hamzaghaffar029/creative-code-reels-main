@@ -1,0 +1,9 @@
+{
+  "name": "happy-new-year-td",
+  "version": "1.0.0",
+  "description": "4,000 birds turn into a 3D New Year globe of 'Happy New Year' in 117 languages, TouchDesigner style (three.js).",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "render": "python render.py"
+  }
+}

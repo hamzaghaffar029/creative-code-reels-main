@@ -62,6 +62,10 @@ AI images + a Kling clip, with every effect, transition and particle made in Pyt
 
 4,000 wireframe birds dissolve into 460,000 particles that build a 3D heart of "I love you" in 117 languages, then crumble into dust. One HTML file (three.js + GLSL). Run `npx serve .` in the folder, or export the exact MP4 with `python render.py`.
 
+## 🎆 Happy New Year · 2027 — [happy-new-year-td](./happy-new-year-td)
+
+4,000 wireframe birds dissolve into 460,000 particles that build a 3D globe of "Happy New Year" in 117 languages. 2027 comes up, the globe turns, then it bursts into gold fireworks. Full-screen HTML file (three.js + GLSL). Run `npx serve .` in the folder.
+
 ## 🌹 Rose Bouquet — [particle-rose-bouquet](./particle-rose-bouquet)
 
 36 red roses bloom from tiny buds in 30 seconds, made of about 460,000 particles. React Three Fiber + GLSL. Run `npm install` then `npm run dev` in the folder, or just double-click `rose-bouquet-standalone.html`.
